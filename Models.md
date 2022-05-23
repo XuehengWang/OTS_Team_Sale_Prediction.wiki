@@ -1,5 +1,4 @@
 # Learn related models
 
-***
-References:
-1. 
+### References:
+* 
