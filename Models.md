@@ -44,7 +44,7 @@ https://www.unilever.com/files/92ui5egz/production/5e5eba8c5179bfcad19c3775a7f58
 
 
 * 基于环境因素的医药销售预测研究
-<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.html
+<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
 
 > Methods of feature selection
 
