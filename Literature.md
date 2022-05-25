@@ -15,7 +15,7 @@
 
 **Key step: Create a set of product features that characterizes each product** 
 > Using product description (text parsing) , names, weight, package feature, promo, store (need to characterize stores)…
-> Target var: logarithm of total amount of sales for a definite product in a definite store
+> <br>Target var: logarithm of total amount of sales for a definite product in a definite store
 
 **Feature selection:** 
 > Random Forest classifier for feature importance
@@ -45,14 +45,14 @@
 
 product life-cycle (PLC) curves: the shape of the curve when the product’s demand over time is made into a graph
 
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249327-20a4b1c6-4ab0-4693-86fa-7e943e07605a.png">
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249337-0a842971-3e56-48e4-b5f4-78acaaf9d6b4.png">
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249344-05d875c6-c845-4a49-84ad-2ce3239ec35a.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249327-20a4b1c6-4ab0-4693-86fa-7e943e07605a.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249337-0a842971-3e56-48e4-b5f4-78acaaf9d6b4.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249344-05d875c6-c845-4a49-84ad-2ce3239ec35a.png">
 
 > Different kinds of life-cycle curves
-> `triangular life-cycle curve should be a good fit for any product without a significant maturity phase, such as clothes or accessories pegged to the latest fashions, as well as electronics.` 
+> <br>`triangular life-cycle curve should be a good fit for any product without a significant maturity phase, such as clothes or accessories pegged to the latest fashions, as well as electronics.` 
 
-* **Ideas: **
+* **Ideas:** 
 1. Also classify the historical products according to their PLC curves
 2. Use the PLC curves of the similar historical products to determine the sale curve of the new products, which might be helpful for the prediction of the amount of sale
 
