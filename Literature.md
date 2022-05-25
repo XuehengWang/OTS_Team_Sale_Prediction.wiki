@@ -151,9 +151,8 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251875-4ae9c94d-8150-4d2e-89d3-022f07a76af2.png">
 
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170251940-7cbf71be-6424-451d-98a2-a0f45486914f.png">
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/71973702/170251940-7cbf71be-6424-451d-98a2-a0f45486914f.png">
 
 
-**相关模型**
-> <br>Xgboost, random forest
+**相关模型:**Xgboost, random forest
 
