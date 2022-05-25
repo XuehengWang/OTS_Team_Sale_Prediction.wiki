@@ -103,11 +103,37 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 5. cannibalization effect 
 
 
-* https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
-<br>Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
+***
 
-* https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
-<br>基于环境因素的医药销售预测研究
+### #5
+
+* Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
+<br>https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
+
+* **Takeaway:**
+
+`Correlation-based relationship. `
+1) Pearson correlation coefficient 
+2) Spearman correlation coefficient 
+3) Kendall correlation coefficient
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170250771-f61996e6-0cb5-4420-adf9-e89181eec32e.png">
+
+> Graph representation
+> Might be helpful for clustering existed products and classify the new product
+
+
+***
+
+
+### #6
+
+* 基于环境因素的医药销售预测研究
+<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
+
+**特征选择Feature selection:**
+
+
 > Methods of feature selection
 
 
