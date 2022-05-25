@@ -1,7 +1,7 @@
 # Learn related models
 
 ### References:
-* 2021 Unilever annual report
+* 2021 Unilever annual report (help with dividing products to different sections and understand scale)
 > multi-year sales growth plan: 3-5%
 <br>2021 sales growth: 4.5%
 <br>2021 price growth: 2.9%
