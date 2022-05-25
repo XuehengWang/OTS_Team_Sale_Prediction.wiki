@@ -146,12 +146,10 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 
 **用validation set进行参数选择:**
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170251861-45823165-f1b5-46ae-b73c-ab98724fd303.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170251869-2770607f-3013-4998-bc68-a2fcaa0c3539.png">
-
-<br>
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170251875-4ae9c94d-8150-4d2e-89d3-022f07a76af2.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170251940-7cbf71be-6424-451d-98a2-a0f45486914f.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251861-45823165-f1b5-46ae-b73c-ab98724fd303.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251869-2770607f-3013-4998-bc68-a2fcaa0c3539.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251875-4ae9c94d-8150-4d2e-89d3-022f07a76af2.png">
+<br><img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170251940-7cbf71be-6424-451d-98a2-a0f45486914f.png">
 
 
 **相关模型:** 
