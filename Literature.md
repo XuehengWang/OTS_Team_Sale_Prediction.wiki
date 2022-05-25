@@ -17,20 +17,22 @@
 * 快消品产品特征对销量的影响研究——基于牙膏行业的分析
 <br>https://zhuanlan.zhihu.com/p/396495644
 
-“SOR”模型
+> “SOR”模型
 
 <img width="417" alt="image" src="https://user-images.githubusercontent.com/71973702/170244387-8fd44ba4-7adc-4cfb-ad9e-2b5d53037d4d.png">
 
-H1: 产品特征（功能）正向影响购买意愿
-H2: 产品独特度（品牌，外观）…
-H3: 产品价格…
-H4: 购买意愿对购买行为有正向影响 
+> 产品特征（功能)：Ax (categorical variable)
+> 产品独特度（品牌，外观)：Bx
+> 产品价格: Cx
+> 购买意愿：Dx
+> 后续购买行为：Ex
 
-特征：Ax (categorical variable)
-独特度：Bx
-价格: Cx
-购买意愿：Dx
-后续购买行为：Ex
+    * 问卷调查法做描述性统计分析
+
+**Takeaway:**
+结构模型:
+
+<img width="419" alt="image" src="https://user-images.githubusercontent.com/71973702/170245590-22844338-fdd0-4ec8-bfd9-72b3591355c4.png">
 
 
 * https://retalon.com/blog/forecasting-new-products
