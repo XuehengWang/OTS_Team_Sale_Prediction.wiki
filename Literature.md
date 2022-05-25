@@ -129,7 +129,7 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 ### #6
 
 * 基于环境因素的医药销售预测研究
-<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
+<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.html
 
 **特征选择(Feature selection):**
 
