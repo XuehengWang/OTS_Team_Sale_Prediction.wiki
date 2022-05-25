@@ -13,9 +13,8 @@
 <br> home care: 3.9% (10.6)
 https://www.unilever.com/files/92ui5egz/production/5e5eba8c5179bfcad19c3775a7f58db428bcaf91.pdf
 
-
-* https://www.kaggle.com/c/grupo-bimbo-inventory-demand/discussion/23863
-<br>Kaggle’s Competition: Grupo Bimbo Inventory Demand (1st place solution)
+* Kaggle’s Competition: Grupo Bimbo Inventory Demand (1st place solution)
+<br>https://www.kaggle.com/c/grupo-bimbo-inventory-demand/discussion/23863
 > Similarity: do not have historical data of sale
 
 > Codes:
@@ -23,23 +22,30 @@ https://www.unilever.com/files/92ui5egz/production/5e5eba8c5179bfcad19c3775a7f58
 <br>https://www.kaggle.com/ybabakhin/grupo-bimbo-inventory-demand/products-clustering
 <br>https://www.kaggle.com/mlandry/grupo-bimbo-inventory-demand/h2o-gbm/run/263502
 
-* https://insight.kellogg.northwestern.edu/article/how-to-predict-demand-for-your-new-product-2
-<br>How to Predict Demand for Your New Product
+
+* How to Predict Demand for Your New Product
+<br>https://insight.kellogg.northwestern.edu/article/how-to-predict-demand-for-your-new-product-2
 > product life-cycle (PLC) curves
 
-* https://zhuanlan.zhihu.com/p/396495644
-<br>快消品产品特征对销量的影响研究——基于牙膏行业的分析
+* 快消品产品特征对销量的影响研究——基于牙膏行业的分析
+<br>https://zhuanlan.zhihu.com/p/396495644
 
-* https://retalon.com/blog/forecasting-new-products
-<br>How to Effectively Forecast Demand for New Products and Optimize for Launch
+
+
+* How to Effectively Forecast Demand for New Products and Optimize for Launch
+<br>https://retalon.com/blog/forecasting-new-products
 > Difficulties of the prediction (一篇广告…)
 
 
-* https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
-<br>Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
 
-* https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
-<br>基于环境因素的医药销售预测研究
+* Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
+<br>https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
+
+
+
+* 基于环境因素的医药销售预测研究
+<br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.html
+
 > Methods of feature selection
 
 
