@@ -22,8 +22,8 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170248126-b81404f4-8d53-40f4-94e1-461b166369b4.png">
 
 **Important ideas:** 
-    know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. 
-<br>So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.
+    * know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. 
+<br>`So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.`
 
 > Codes:
 <br>https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
