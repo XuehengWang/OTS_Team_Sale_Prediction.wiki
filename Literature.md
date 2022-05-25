@@ -112,7 +112,7 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 
 * **Takeaway:**
 
-`Correlation-based relationship. `
+`Correlation-based relationship might be helpful for clustering existed products and classify the new product`
 1) Pearson correlation coefficient 
 2) Spearman correlation coefficient 
 3) Kendall correlation coefficient
@@ -120,7 +120,7 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170250771-f61996e6-0cb5-4420-adf9-e89181eec32e.png">
 
 > Graph representation
-> Might be helpful for clustering existed products and classify the new product
+
 
 
 ***
@@ -131,10 +131,26 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 * 基于环境因素的医药销售预测研究
 <br>https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
 
-**特征选择Feature selection:**
+**特征选择(Feature selection):**
+
+1. 过滤式算法 (Filter): 用特征与目标值相关系数选出最优特征子集
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170251490-57b707ef-8ca1-44b9-b46a-b0d0439ee1a6.png">
+
+2. 封装式算法（Wrapper）-> 重复:feature importance，drop feature
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170251657-ad9348bb-06c1-4fd1-939d-f2394712dffc.png">
+
+3. 嵌入式算法（Embedded）：计算feature importance和设定阈值
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170251738-e5bbba11-f117-48f2-9c93-9c6d7da81a43.png">
 
 
-> Methods of feature selection
+**用validation set进行参数选择:**
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251861-45823165-f1b5-46ae-b73c-ab98724fd303.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251869-2770607f-3013-4998-bc68-a2fcaa0c3539.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170251875-4ae9c94d-8150-4d2e-89d3-022f07a76af2.png">
+
+<img width="313" alt="image" src="https://user-images.githubusercontent.com/71973702/170251940-7cbf71be-6424-451d-98a2-a0f45486914f.png">
 
 
+**相关模型**
+> <br>Xgboost, random forest
 
