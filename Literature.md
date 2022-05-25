@@ -22,8 +22,16 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170248126-b81404f4-8d53-40f4-94e1-461b166369b4.png">
 
 **Important ideas:** 
-    * know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. 
-<br>`So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.`
+`know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. `
+> <br>So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.
+
+* **Takeaway:**
+
+1. Create product features (text parsing of product name variable, lagged value, store info…), merge back to original data frame via key (product_ID)
+2. Select top features (subset of feature) using function xgb.importance() of ‘xgboost’ R package
+3. Prepare validation set
+4. Multi-level models, reduce correlation of results of level1 models to take into level2 models (drop features?)
+
 
 > Codes:
 <br>https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
