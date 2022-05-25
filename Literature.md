@@ -6,13 +6,24 @@
 
 **Models: Multilevel models**
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/71973702/170246648-dc5c8ae3-fcf7-4425-83b1-ebbd8082f401.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170246648-dc5c8ae3-fcf7-4425-83b1-ebbd8082f401.png">
 
 
 > <br>Level1: most of 1st level models was XGBoost classifier
 > <br>Level2: used ExtraTrees classifier and linear model from Python scikit-learn, the results from the first level classifiers were treated as the features for the classifiers on the second level
 > <br>Level3: weighted average of level2 models.
 
+**Key step: Create a set of product features that characterizes each product** 
+> Using product description (text parsing) , names, weight, package feature, promo, store (need to characterize stores)…
+> Target var: logarithm of total amount of sales for a definite product in a definite store
+
+**Feature selection:** 
+> Random Forest classifier for feature importance
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170248126-b81404f4-8d53-40f4-94e1-461b166369b4.png">
+
+**Important ideas:** 
+    know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. 
+<br>So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.
 
 > Codes:
 <br>https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
