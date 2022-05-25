@@ -19,20 +19,21 @@
 
 > “SOR”模型
 
-<img width="417" alt="image" src="https://user-images.githubusercontent.com/71973702/170244387-8fd44ba4-7adc-4cfb-ad9e-2b5d53037d4d.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170244387-8fd44ba4-7adc-4cfb-ad9e-2b5d53037d4d.png">
 
 > 产品特征（功能)：Ax (categorical variable)
-> 产品独特度（品牌，外观)：Bx
-> 产品价格: Cx
-> 购买意愿：Dx
-> 后续购买行为：Ex
+> <br>产品独特度（品牌，外观)：Bx
+> <br>产品价格: Cx
+> <br>购买意愿：Dx
+> <br>后续购买行为：Ex
 
-    * 问卷调查法做描述性统计分析
+    问卷调查法做描述性统计分析
 
 **Takeaway:**
+
 结构模型:
 
-<img width="419" alt="image" src="https://user-images.githubusercontent.com/71973702/170245590-22844338-fdd0-4ec8-bfd9-72b3591355c4.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170245590-22844338-fdd0-4ec8-bfd9-72b3591355c4.png">
 
 
 * https://retalon.com/blog/forecasting-new-products
