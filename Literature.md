@@ -39,15 +39,18 @@
 <br>https://www.kaggle.com/ybabakhin/grupo-bimbo-inventory-demand/products-clustering
 <br>https://www.kaggle.com/mlandry/grupo-bimbo-inventory-demand/h2o-gbm/run/263502
 
+
+***
+
 ### #2
 * How to Predict Demand for Your New Product
 <br>https://insight.kellogg.northwestern.edu/article/how-to-predict-demand-for-your-new-product-2
 
 product life-cycle (PLC) curves: the shape of the curve when the product’s demand over time is made into a graph
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249327-20a4b1c6-4ab0-4693-86fa-7e943e07605a.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249337-0a842971-3e56-48e4-b5f4-78acaaf9d6b4.png">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/71973702/170249344-05d875c6-c845-4a49-84ad-2ce3239ec35a.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170249327-20a4b1c6-4ab0-4693-86fa-7e943e07605a.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170249337-0a842971-3e56-48e4-b5f4-78acaaf9d6b4.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/71973702/170249344-05d875c6-c845-4a49-84ad-2ce3239ec35a.png">
 
 > Different kinds of life-cycle curves
 > <br>`triangular life-cycle curve should be a good fit for any product without a significant maturity phase, such as clothes or accessories pegged to the latest fashions, as well as electronics.` 
@@ -56,6 +59,9 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 1. Also classify the historical products according to their PLC curves
 2. Use the PLC curves of the similar historical products to determine the sale curve of the new products, which might be helpful for the prediction of the amount of sale
 
+
+
+***
 
 ### #3
 
@@ -81,9 +87,20 @@ product life-cycle (PLC) curves: the shape of the curve when the product’s dem
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170245590-22844338-fdd0-4ec8-bfd9-72b3591355c4.png">
 
 
-* https://retalon.com/blog/forecasting-new-products
-<br>How to Effectively Forecast Demand for New Products and Optimize for Launch
-> Difficulties of the prediction (一篇广告…)
+***
+
+### #4
+
+* How to Effectively Forecast Demand for New Products and Optimize for Launch (一篇广告…)
+<br>https://retalon.com/blog/forecasting-new-products
+
+**Difficulties of prediction:**
+
+1. Geography
+2. Demographics
+3. Personalized assortment
+4. Space constraints
+5. cannibalization effect 
 
 
 * https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
