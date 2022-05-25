@@ -19,7 +19,7 @@ https://www.unilever.com/files/92ui5egz/production/5e5eba8c5179bfcad19c3775a7f58
 > Similarity: do not have historical data of sale
 
 > Codes:
-https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
+<br>https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
 <br>https://www.kaggle.com/ybabakhin/grupo-bimbo-inventory-demand/products-clustering
 <br>https://www.kaggle.com/mlandry/grupo-bimbo-inventory-demand/h2o-gbm/run/263502
 
@@ -36,10 +36,10 @@ https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing
 
 
 * https://scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1692&amp;context=etd_projects
-Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
+<br>Stock Market Prediction Using Ensemble of Graph theory, Machine Learning and Deep Learning Models
 
 * https://cdmd.cnki.com.cn/Article/CDMD-10741-1019104234.htm
-基于环境因素的医药销售预测研究
+<br>基于环境因素的医药销售预测研究
 > Methods of feature selection
 
 
