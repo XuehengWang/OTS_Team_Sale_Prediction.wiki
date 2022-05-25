@@ -1,7 +1,18 @@
+### #1
+* Kaggle’s Competition: Grupo Bimbo Inventory Demand (1st place solution)
+<br>https://www.kaggle.com/c/grupo-bimbo-inventory-demand/discussion/23863
 
-* https://www.kaggle.com/c/grupo-bimbo-inventory-demand/discussion/23863
-<br>Kaggle’s Competition: Grupo Bimbo Inventory Demand (1st place solution)
-> Similarity: do not have historical data of sale
+> Similarity: do not have historical data of sales
+
+**Models: Multilevel models**
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/71973702/170246648-dc5c8ae3-fcf7-4425-83b1-ebbd8082f401.png">
+
+
+> <br>Level1: most of 1st level models was XGBoost classifier
+> <br>Level2: used ExtraTrees classifier and linear model from Python scikit-learn, the results from the first level classifiers were treated as the features for the classifiers on the second level
+> <br>Level3: weighted average of level2 models.
+
 
 > Codes:
 <br>https://www.kaggle.com/lyytinen/grupo-bimbo-inventory-demand/basic-preprocessing-for-products
@@ -12,7 +23,7 @@
 <br>How to Predict Demand for Your New Product
 > product life-cycle (PLC) curves
 
-### #1
+### #3
 
 * 快消品产品特征对销量的影响研究——基于牙膏行业的分析
 <br>https://zhuanlan.zhihu.com/p/396495644
@@ -29,7 +40,7 @@
 
     问卷调查法做描述性统计分析
 
-*** Takeaway:**
+* **Takeaway:**
 
 结构模型:
 
