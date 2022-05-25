@@ -22,8 +22,9 @@
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/71973702/170248126-b81404f4-8d53-40f4-94e1-461b166369b4.png">
 
 **Important ideas:** 
-`know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. `
-> <br>So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.
+<br>`know previous weeks’ sales -> If previous week too many products were supplied and they were not sold, next week this product amount, supplied to the same store, will be decreased. `
+
+> So, include lagged values of target variable “Demanda_uni_equil” as a feature to predict next sales.
 
 * **Takeaway:**
 
@@ -38,9 +39,23 @@
 <br>https://www.kaggle.com/ybabakhin/grupo-bimbo-inventory-demand/products-clustering
 <br>https://www.kaggle.com/mlandry/grupo-bimbo-inventory-demand/h2o-gbm/run/263502
 
-* https://insight.kellogg.northwestern.edu/article/how-to-predict-demand-for-your-new-product-2
-<br>How to Predict Demand for Your New Product
-> product life-cycle (PLC) curves
+### #2
+* How to Predict Demand for Your New Product
+<br>https://insight.kellogg.northwestern.edu/article/how-to-predict-demand-for-your-new-product-2
+
+product life-cycle (PLC) curves: the shape of the curve when the product’s demand over time is made into a graph
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249327-20a4b1c6-4ab0-4693-86fa-7e943e07605a.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249337-0a842971-3e56-48e4-b5f4-78acaaf9d6b4.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/71973702/170249344-05d875c6-c845-4a49-84ad-2ce3239ec35a.png">
+
+> Different kinds of life-cycle curves
+> `triangular life-cycle curve should be a good fit for any product without a significant maturity phase, such as clothes or accessories pegged to the latest fashions, as well as electronics.` 
+
+* **Ideas: **
+1. Also classify the historical products according to their PLC curves
+2. Use the PLC curves of the similar historical products to determine the sale curve of the new products, which might be helpful for the prediction of the amount of sale
+
 
 ### #3
 
